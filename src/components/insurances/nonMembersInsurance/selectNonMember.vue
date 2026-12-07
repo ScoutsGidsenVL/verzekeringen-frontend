@@ -29,7 +29,7 @@ import NonMemberList from '@/components/insurances/nonMembersInsurance/nonMember
 import { ErrorMessage, useField } from 'vee-validate'
 import { NonMember } from '@/serializer/NonMember'
 import { defineComponent, ref } from 'vue'
-import { sideBarState } from 'vue-3-component-library'
+import { sideBarState } from '@/components/library'
 
 export default defineComponent({
   name: 'SelectNonMembers',

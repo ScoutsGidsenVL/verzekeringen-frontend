@@ -112,7 +112,7 @@ import { InputTypes } from '@/enums/inputTypes'
 import { Vehicle } from '@/serializer/Vehicle'
 import { useForm } from 'vee-validate'
 import { useStore } from 'vuex'
-import { BaseSideBar, sideBarState, option } from 'vue-3-component-library'
+import { BaseSideBar, sideBarState, option } from '@/components/library'
 import { InsuranceTypes } from '@/enums/insuranceTypes'
 
 export interface vehicleSideBar {
