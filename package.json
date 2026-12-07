@@ -19,7 +19,6 @@
     "moment": "^2.31.0",
     "vee-validate": "^4.4.0-alpha.2",
     "vue": "~3.2.47",
-    "vue-3-component-library": "git+https://github.com/ScoutsGidsenVL/vue-3-component-library.git#master",
     "vue-router": "^4.0.8",
     "vuex": "^4.0.0",
     "yup": "0.29.3"
