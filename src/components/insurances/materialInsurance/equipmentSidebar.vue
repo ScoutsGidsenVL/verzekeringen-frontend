@@ -137,7 +137,7 @@
 <script lang="ts">
 import { scrollToFirstError, useFormSendWithSuccess, useScrollToTop } from '@/veeValidate/helpers'
 import NonMemberSideBar from '@/components/insurances/nonMembersInsurance/nonMemberSideBar.vue'
-import { sideBarState, option, SuccessToast, BaseSideBar } from 'vue-3-component-library'
+import { sideBarState, option, SuccessToast, BaseSideBar } from '@/components/library'
 import MembersOnlySiderbar from '@/components/insurances/travelAssistance/membersOnlySideBar.vue'
 import EquipmentItem from '@/components/insurances/materialInsurance/equipmentItem.vue'
 import MemberItem from '@/components/insurances/travelAssistance/memberItem.vue'

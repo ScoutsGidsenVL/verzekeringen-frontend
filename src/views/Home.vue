@@ -10,8 +10,6 @@
         <custom-button class="xs:w-100" text="Schadeaangiftes" />
       </router-link>
     </div>
-
-    <!-- <HelloWorld /> -->
   </div>
 </template>
 
@@ -19,13 +17,11 @@
 import store from '@/store/store'
 import { defineComponent, ref } from 'vue'
 import CustomButton from '@/components/CustomButton.vue'
-// import { HelloWorld } from 'vue-3-component-library'
 
 export default defineComponent({
   name: 'Home',
   components: {
     'custom-button': CustomButton,
-    // HelloWorld,
   },
   setup() {
     const user = ref<any>(store.getters.user)

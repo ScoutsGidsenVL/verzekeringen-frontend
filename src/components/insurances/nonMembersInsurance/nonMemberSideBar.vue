@@ -124,7 +124,7 @@ import { NonMember } from '@/serializer/NonMember'
 import { InputTypes } from '@/enums/inputTypes'
 import { useForm } from 'vee-validate'
 import { useStore } from 'vuex'
-import { BaseSideBar, sideBarState, option } from 'vue-3-component-library'
+import { BaseSideBar, sideBarState, option } from '@/components/library'
 
 export default defineComponent({
   name: 'NonMemberSideBar',

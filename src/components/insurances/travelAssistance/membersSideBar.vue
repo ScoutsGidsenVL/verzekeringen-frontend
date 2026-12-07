@@ -56,7 +56,7 @@ import { InputTypes } from '@/enums/inputTypes'
 import { Member } from '@/serializer/Member'
 import { useStore } from 'vuex'
 import { NonMemberRepository } from '@/repositories/nonMemberRepository'
-import { BaseSideBar } from 'vue-3-component-library'
+import { BaseSideBar } from '@/components/library'
 
 export default defineComponent({
   name: 'MemberSideBar',
