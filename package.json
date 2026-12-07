@@ -15,11 +15,11 @@
     "axios": "^0.35.0",
     "core-js": "^3.6.5",
     "file-saver": "^2.0.5",
-    "inuits-vuejs-oidc": "git+https://github.com/inuits/inuits-vuejs-oidc.git#next",
+    "inuits-vuejs-oidc": "file:./vendor/inuits-vuejs-oidc",
     "moment": "^2.31.0",
     "vee-validate": "^4.4.0-alpha.2",
     "vue": "~3.2.47",
-    "vue-3-component-library": "git+https://github.com/ScoutsGidsenVL/vue-3-component-library.git#master",
+    "vue-3-component-library": "file:./vendor/vue-3-component-library",
     "vue-router": "^4.0.8",
     "vuex": "^4.0.0",
     "yup": "0.29.3"
